@@ -1,0 +1,15 @@
+Monthly Clinic Report,December 2025
+
+Metric,Value
+Total Clients Visited,0
+Drug-Only Pickups,0
+Drugs + VL Test,0
+Expected Visitors,1
+Actual Visitors,0
+Missed Appointments,1
+
+Viral Load Results
+Patients with Results,47
+Suppressed (<50),33
+Not Suppressed (≥50),14
+Suppression Rate (%),70.2%

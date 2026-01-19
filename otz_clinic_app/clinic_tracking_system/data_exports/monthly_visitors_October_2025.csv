@@ -1,0 +1,47 @@
+Clinic Number,Name,Age,Gender,Visit Date,Purpose,VL Test Ordered,VL Value,VL Status
+MHP-12-0034,ADIKWU BENEDICT,14,Male,31-10-2025,Drugs + VL Test,Yes,,
+MH-20-0171,NASARA MARY,19,Female,31-10-2025,Drugs + VL Test,Yes,,
+MHP-09-0071,OKEOWO NIFEMI,13,Male,31-10-2025,Drugs + VL Test,Yes,,
+MHP-11-0026,ADUEME DEBORAH,17,Female,29-10-2025,Drugs + VL Test,Yes,,
+MH-20-0183,ADESANYA OLUWAJOMILOJU,20,Male,26-10-2025,Drug Pickup Only,No,,
+MH-25-0087,Urum Nkechinyere,15,Female,24-10-2025,Drugs + VL Test,Yes,,
+MH-17-0230,OLADEMOMI MERCY,23,Female,24-10-2025,Drug Pickup Only,No,,
+MH-19-0190,MOSHOOD ZAINAB,21,Female,24-10-2025,Drugs + VL Test,Yes,,
+MH-24-0065,KALU GODSPOWER,19,Female,21-10-2025,Drugs + VL Test,Yes,,
+MHP-13-0018,RAJI MUSTEKEEM,13,Male,21-10-2025,Drugs + VL Test,Yes,,
+MH-18-0208,APAKAMA CHINOYE,23,Female,21-10-2025,Drugs + VL Test,Yes,,
+MHP-11-0017,MOSHOOD RAFIAT,16,Female,21-10-2025,Drugs + VL Test,Yes,,
+MH-19-0041,ADIZUE PRECIOUS,22,Female,17-10-2025,Drugs + VL Test,Yes,,
+MH-18-0238,OBIRI CONFIDENCE,23,Male,17-10-2025,Drugs + VL Test,Yes,,
+MH- 24-0127,Achi SARAH,21,Female,14-10-2025,Drugs + VL Test,Yes,,
+MH-22-0020,ADEGOKE AYOMIDE,19,Female,14-10-2025,Drugs + VL Test,Yes,,
+MH-22-0055,POOPOLA DAVID,15,Male,14-10-2025,Drugs + VL Test,Yes,,
+MHP-09-0041,ALANI BLESSING,15,Female,14-10-2025,Drugs + VL Test,Yes,,
+MH-23-0034,NWEKE JUSTICE,21,Male,14-10-2025,Drugs + VL Test,Yes,,
+NMP-11-0069,ONI AYINKE,16,Female,14-10-2025,Drugs + VL Test,Yes,,
+MHP-12-0036,EZEH CHIDERA,15,Male,14-10-2025,Drugs + VL Test,Yes,19,Suppressed
+MHP-12-0005,UCHENNA FAVOUR,15,Male,10-10-2025,Drugs + VL Test,Yes,35,Suppressed
+MH-20-0138,Bassey Peace,20,Female,10-10-2025,Drug Pickup Only,No,,
+MHP-17-0005,CHARLES DEBORAH,18,Female,10-10-2025,Drugs + VL Test,Yes,154,Not Suppressed
+MH-18-0070,ADELODUN MISTURA,20,Female,10-10-2025,Drugs + VL Test,Yes,19,Suppressed
+MH-20-0044,ADEGOKE PRECIOUS,21,Female,10-10-2025,Drugs + VL Test,Yes,20,Suppressed
+MHP-08-0031,OLELE EBUBE,17,Female,10-10-2025,Drugs + VL Test,Yes,20,Suppressed
+MHP-10-0037,ISAIAH JANET,14,Female,07-10-2025,Drugs + VL Test,Yes,250,Not Suppressed
+MH-18-0179,EKONG GABRIEL,22,Male,07-10-2025,Drug Pickup Only,No,,
+MH-20-0112,OYEDELE ISIAQ,21,Male,07-10-2025,Drugs + VL Test,Yes,,
+MH-20-0113,EDUZIE  OGHENEKHOGE,20,Male,07-10-2025,Drugs + VL Test,Yes,20,Suppressed
+MH-20-0127,AWEH SAIDAT,18,Female,07-10-2025,Drugs + VL Test,Yes,20,Suppressed
+MH-20-0127,AWEH SAIDAT,18,Female,07-10-2025,Drugs + VL Test,Yes,1180,Not Suppressed
+MH-20-0113,EDUZIE  OGHENEKHOGE,20,Male,07-10-2025,Drug Pickup Only,No,,
+MHP-12-0046,EMMANUEL EKEMINI,15,Female,07-10-2025,Drug Pickup Only,No,,
+MH-21-0096,Martins Sharon,19,Female,07-10-2025,Drug Pickup Only,No,,
+MHP-12-0032,AKIOLUWA ASAOLUWA,11,Female,07-10-2025,Drugs + VL Test,Yes,34,Suppressed
+MHP-24-0009,Cathy Lee,17,Female,05-10-2025,Drug Pickup Only,No,,
+MHP-24-0008,Ben Carter,12,Male,04-10-2025,Drug Pickup Only,No,,
+MH-24-0009,John Doe,34,Male,04-10-2025,Drug Pickup Only,No,,
+MH-20-0034,Ike Chidnma,20,Female,04-10-2025,Drug Pickup Only,No,,
+MH-20-0034,Ike Chidnma,20,Female,03-10-2025,Drug Pickup Only,No,60,Not Suppressed
+MH-20-0034,Ike Chidnma,20,Female,03-10-2025,Drug Pickup Only,No,60,Not Suppressed
+MH-20-0034,Ike Chidnma,20,Female,03-10-2025,Drugs + VL Test,Yes,60,Not Suppressed
+MHP-24-0008,Ben Carter,12,Male,03-10-2025,Drugs + VL Test,Yes,189,Not Suppressed
+MH-24-0009,John Doe,34,Male,03-10-2025,Drug Pickup Only,No,,

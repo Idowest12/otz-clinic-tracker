@@ -1,0 +1,11 @@
+Clinic Number,Name,Age,Gender,Visit Date,Purpose,VL Test Ordered,VL Value,VL Status
+MH-25-0087,Urum Nkechinyere,15,Female,18-11-2025,Complaint,No,,
+MH-25-0087,Urum Nkechinyere,15,Female,14-11-2025,Drug Pickup Only,No,,
+MHP-12-0022,JOSEPH VICTORIA,17,Female,14-11-2025,Drugs + VL Test,Yes,,
+MHP-12-0023,JOSEPH MARGARET,15,Female,14-11-2025,Drugs + VL Test,Yes,,
+MH-18-0147,ONIME HAPPINESS,22,Female,11-11-2025,Drugs + VL Test,Yes,,
+MHP-23-0001,UKPAI BLESSING,16,Female,11-11-2025,Drugs + VL Test,Yes,,
+MH-24-0116,Okotcha Esther,22,Female,11-11-2025,Drugs + VL Test,Yes,,
+MH-24-0086,AGBO OBINNA,20,Male,04-11-2025,Drugs + VL Test,Yes,55,Not Suppressed
+MHP-10-0049,ABUBAKAR NURUDEEN,16,Male,04-11-2025,Drugs + VL Test,Yes,,
+MH-21-0149,ORJI AMARACHI,19,Female,04-11-2025,Drugs + VL Test,Yes,19,Suppressed
